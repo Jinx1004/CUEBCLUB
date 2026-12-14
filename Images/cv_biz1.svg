@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#241a0f"/><stop offset="1" stop-color="#7a5220"/>
+</linearGradient>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="110" cy="58" r="150" fill="#f0d49a" opacity="0.07"/>
+<circle cx="722" cy="404" r="190" fill="#f0d49a" opacity="0.05"/>
+<rect x="196" y="286" width="58" height="70" rx="8" fill="#f0d49a" opacity="0.38"/><rect x="278" y="246" width="58" height="110" rx="8" fill="#f0d49a" opacity="0.53"/><rect x="360" y="200" width="58" height="156" rx="8" fill="#f0d49a" opacity="0.6799999999999999"/><rect x="442" y="160" width="58" height="196" rx="8" fill="#f0d49a" opacity="0.83"/><polyline points="200,268 300,220 390,240 500,150 600,102" fill="none" stroke="#f0d49a" stroke-width="5" stroke-linecap="round" opacity="0.9"/><polygon points="600.0,102.0 566.0,94.0 580.0,126.0" fill="#f0d49a" opacity="0.9"/><rect x="556" y="300" width="124" height="72" rx="10" fill="#7a5220" opacity="0.5"/><rect x="596" y="286" width="48" height="16" rx="8" fill="none" stroke="#f0d49a" stroke-width="4" opacity="0.6"/>
+<rect x="0" y="404" width="800" height="46" fill="#241a0f" opacity="0.55"/>
+</svg>

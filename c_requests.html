@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+	入社申请审核 · 社团之家
+</title><link rel="icon" type="image/svg+xml" href="Images/favicon.svg" /><link href="App_Themes/Campus/Campus.css" type="text/css" rel="stylesheet" /></head>
+<body class="admin-body">
+<form id="form1" data-form="/club/Requests.aspx">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="1AgGnlr5BVS2Gfixis+bG/7SMXT7vlRg+UaypQpYt/L+uug+pk6iFVhiiVTtwR1vki5cZnpFz2hvaYPNgcxB6xwIQKsbcGRu0AaSiptU15EcxNAtapOAGqmzbAaceVy8VdvH5cOFRr/vYh87tS08jA3hkD7h/csaJKnshcTI8HAtGyD7DpPJg0MXKfFDVZ7jDsnu4HSTqUgbmnmNFs3PBuMZOCiqk6NiyzBYm/lsiGOHT+GwtNTi+nKRHu6elKidOsE/MrJIgDk81s+E3nfdrYjNy84eAEXsd4jl/wKpqvU16c5uZhKSAgJitJBixLsWbLYKPy0X2evsw41fhUr1jNSCP5C8Biw+4Lh/zUBO0P/J1DiHS7tFBs8dqO5OMPCLgQFggLuP6dhRyo/yZtIGzCQDvA9yQq0LvRmAglHvI+9LB1tRPTqLQaXWKCGj+gmoCwjSWWXpu7Jn+wZt3bViDK3QL9ky0USwDf4JuK6XOkPkBmLlW/wNCkWOAZ1O4xOSg/IjTW1YYiE9jnZp/JVxn36C6yctt9KhKFu9jTzuc2HSm/v0Eiz8iWyNwyEhq3ETq3gwt5nPW/21vb8a6bkb/jEFEyXNHVQeOqXJoKyP0FcQip1bxvbd342RSrm8R00v46xVyXQ//1mt9B0jS/H7166rN1I0qTql86yNeU6tZ1AA8+Mr2buG/W/jb6snoQGjqYzKJbbBZK8ZiDmhJS5bDB+YCJQxOIPy2u8ieQEus+6e0IuHRJhq3wYjfJftcqsIuyp8WsYbLFf8mK80p7KLEL7sngYNJRuiUbeO/SifiB8ZiaujMBQM/FuONc4ABBhRxi+1l4jLC/dF9XRBxjp3/n2R3xH158dFYpXHenvCrHSAX5Z6ftr0dCYhWWeCj5OY8yViCo3O8+QU0YaPnVQIb1SuuYlLGjlV9hTwdiJ8lQZKkAi0P3rtkNhk2wH42LJZKpy7/ybxQxLSHfgeG7ydZu5pZgV3f1FqE5hZjQ1vZQNIUVl/rXimYVaIq+F/jhreDTQc9jTO9DtYRH7UHvH/MqrrUi5IhJvGozwCvnWFyjg=" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="52C782D6" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="hJdvJ+gpGInVz93912B27o1RQZg4QJyoDxLlNvSTrChbYKwEjLNpwR4tWl6z2J1JX7QkLjFnQYXcnkMKb3bL34FgfBKHXpUTirzYL83vFAFAxdLYCA9DNhaLotw+fDPfy1s4lyEC9/VRvfgWyVUxw3V6kBdoMmqaoOCPVI7ockLA6ONJkO2iyrHA/OMNhDMeLmWVcav7CRwzoV9S32vjeQ==" />
+
+<div class="admin-shell">
+    <aside class="admin-side">
+        <div class="logo">
+            <b>社团之家</b>
+            <span>社长工作台</span>
+        </div>
+        <nav class="admin-nav">
+            <a href="c_default.html" class=''>社团工作台</a>
+            <a href="c_requests.html" class='on'>入社申请审核</a>
+            <a href="c_articleedit.html" class=''>发布社团资讯</a>
+            <a href='ClubDetail_9.html'>社团主页</a>
+            <a href="index.html">返回前台</a>
+        </nav>
+    </aside>
+
+    <div class="admin-main">
+        <div class="admin-top">
+            <div class="who">当前登录：<b>王一鸣（摄影协会 &#183; 社长 club09）</b></div>
+            <div class="who">
+                <a onclick="return confirm(&#39;确定要退出登录吗？&#39;);" id="btnLogout" href="login.html" data-logout="1">退出登录</a>
+            </div>
+        </div>
+
+        <div class="admin-content">
+            
+
+<h2 style="font-size:16px;margin-bottom:6px;">入社申请审核</h2>
+<p style="font-size:13px;color:#6b7785;margin-bottom:20px;">
+    这里只显示<b>本社团</b>收到的申请。审核通过后该学生即视为入社，社团成员数自动加一；审核结果会同步到学生中心。
+</p>
+
+
+
+<div style="display:flex;align-items:center;justify-content:space-between;margin:22px 0 14px;">
+    <h2 style="font-size:15px;">待审核（2）</h2>
+</div>
+
+<div id="MainContent_pnlWaiting">
+	
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th style="width:120px;">学号</th>
+                <th style="width:90px;">姓名</th>
+                <th style="width:120px;">学院</th>
+                <th>申请留言</th>
+                <th style="width:150px;">提交时间</th>
+                <th style="width:150px;">操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+                    <tr>
+                        <td>32024210018</td>
+                        <td>闻嘉禾</td>
+                        <td>会计学院</td>
+                        <td>想学人像摄影，手里只有手机，可以加入吗？</td>
+                        <td>2026-12-11 23:33</td>
+                        <td>
+                            <a class="link-edit" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">通过</a>
+                            <a onclick="return confirm(&#39;确定拒绝这条申请吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">拒绝</a>
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <td>32024210017</td>
+                        <td>季明远</td>
+                        <td>经济学院</td>
+                        <td>平时喜欢拍照片，想跟大家一起去扫街。</td>
+                        <td>2026-12-12 23:33</td>
+                        <td>
+                            <a class="link-edit" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">通过</a>
+                            <a onclick="return confirm(&#39;确定拒绝这条申请吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">拒绝</a>
+                        </td>
+                    </tr>
+                
+        </tbody>
+    </table>
+
+</div>
+
+
+
+<h2 style="font-size:15px;margin:30px 0 14px;">最近处理过的申请</h2>
+
+<div id="MainContent_pnlDone">
+	
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th style="width:120px;">学号</th>
+                <th style="width:90px;">姓名</th>
+                <th>申请留言</th>
+                <th style="width:100px;">结果</th>
+                <th style="width:150px;">审核时间</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+                    <tr>
+                        <td>32024210019</td>
+                        <td>毕清和</td>
+                        <td>看了图书馆一层的摄影展，很想加入。</td>
+                        <td><span class='st st-ok'>已通过</span></td>
+                        <td>2026-12-14 10:33</td>
+                    </tr>
+                
+                    <tr>
+                        <td>32024210020</td>
+                        <td>尹晓棠</td>
+                        <td>大一时给班级活动拍过照片，希望系统学一下。</td>
+                        <td><span class='st st-ok'>已通过</span></td>
+                        <td>2026-12-13 23:41</td>
+                    </tr>
+                
+        </tbody>
+    </table>
+
+</div>
+
+
+
+
+        </div>
+    </div>
+</div>
+
+</form>
+<script src="demo.js"></script>
+</body>
+</html>

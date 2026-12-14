@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+	帖子审核 · 社团之家后台
+</title><link rel="icon" type="image/svg+xml" href="Images/favicon.svg" /><link href="App_Themes/Campus/Campus.css" type="text/css" rel="stylesheet" /></head>
+<body class="admin-body">
+<form id="form1" data-form="/admin/ArticleAudit.aspx">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="7zV9gz2gmVsCQGnO/JP4XWlzZMsAyFw+EIQOKTgfka2uEyt0Aplca8lDtXMrNEbzVOhvlj5Pu5yThz4EKruDb6Upt1IgouLbe9EuwqYP8+J8toBYjgr2tH5pyfqqeVsTXIa9JCdCdWPJF3D3g0h6/kfEOxH1jt5elb+5Wj++1VGFr+lBUlj6fD79Vunctj7VKnkpFuB6Py9l81OxCzA8tu1SnHhhKMVzrSkJVPNbHZOos2gPnh6K+btGueyy5WGewga7tBb4Mhq9QguanKpVPh+dvHDYX/43QyUZw7qdeNStZIWHJf0q70VwPxO3KNoDdKGOfVng1uAiLZAmCJJdyFD0iAbZMO3dIgrg480hZT8hOsHvU5a/+XhJqasqfD/lcd4ntPmqQ3Q1bZ5grz/nRprvCvmgjpRoBPvtCnDYT73bH2HGxXc94zbUSbituLCNIV5lspBm42nwRCRRGsAVO9nF/nAckGX5L5C8qgPt0WifWgm96QtEwetWdRS0RMgaTtBWIVqYibWu3fqtbawtFTMS09b9CVxiWGlmrx2pnzzM8+7+ZVdLWgqsWJzWhsGcTp/PY7v1uSSGouNTkxuj/jChfWlpn2u22ZKCSR8Q4Df6nTdKBMbKRMWqTxWEbdf14bR9yMUFrPV6lR57g9aULx3vMFRm6roDyF2hr1Wd5/23fWx2EjXYdz9MZDj78jbp+TckEsxbI8vHGW2gubjp3W9IpwLrZUX53obxBRew5VVi+i//RwNB/B2apF/1b6ub70+bJBj49h5LLvY63ugF3Wu9gXh70laoBd568NtjbbH9cglo9Sv9qHABnzo1b3OT3lcrUsyiTxU4JLmDYBABhIKzUNCQnPZNeca6V6d/ELx+tDz/LSxVLwN6adok8t5e8w1IVhRiv8IPHecMS2QvfwQ8sl/q/xbgwztzim/mjQwCbRLTsajLTVbohS+nwBDUIFmbH6c8NZlxVvxZmSMK/e1iZUN29v7XSvaHOVdzHzBpn+HzJjWfZ/6l2jakcr31PZnMUqANTpJHbjhK7LWqogRffcTBgiHBQWlCkbnsjR3jTLYOlCsPNDHcg4YlsHXA" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="EF3FC68B" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="e49ySsnXn+vY2S20u/aDGO4iKOg+ShyDkvc+PE2fZhP1yG8NCtJyTyldlztWo6Vn/fDaf8kfb4En/q1gbkSrKbg0zZLOFlrVRHXTVu1m9ikbMcXsvxPgVdcGTtsx1p4knW7nDL02NEevRIdk3Bj4mBsirPTzcrr4hYdvOb8nCld//EzTpEff5Q6lzYsKQ83N5exS55rgtb3BbuRgpGV7PA==" />
+
+<div class="admin-shell">
+    <aside class="admin-side">
+        <div class="logo">
+            <b>社团之家</b>
+            <span>后台管理</span>
+        </div>
+        <nav class="admin-nav">
+            <a href="a_default.html" class=''>工作台</a>
+            <a href="a_audit.html" class='on'>帖子审核</a>
+            <a href="a_articles.html" class=''>我的发布</a>
+            <a href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示" class=''>发布新资讯</a>
+            <a href="a_clubs.html" class=''>社团管理</a>
+            <a href="index.html">返回前台</a>
+        </nav>
+    </aside>
+
+    <div class="admin-main">
+        <div class="admin-top">
+            <div class="who">当前登录：<b>金可欣（jinkexin &#183; 超级管理员）</b></div>
+            <div class="who">
+                <a onclick="return confirm(&#39;确定要退出登录吗？&#39;);" id="btnLogout" href="login.html" data-logout="1">退出登录</a>
+            </div>
+        </div>
+
+        <div class="admin-content">
+            
+
+<h2 style="font-size:16px;margin-bottom:6px;">帖子审核</h2>
+<p style="font-size:13px;color:#6b7785;margin-bottom:18px;">
+    全站汇总各社团社长提交的资讯。审核通过后才会出现在前台首页、资讯列表、搜索与社团主页上。
+</p>
+
+<div class="filter-bar" style="margin-bottom:18px;">
+    <a class='tab on' href='#' data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">待审核<em>2</em></a><a class='tab' href='#' data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">已通过<em>79</em></a><a class='tab' href='#' data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">已拒绝<em>0</em></a>
+</div>
+
+
+
+<div id="MainContent_pnlList">
+	
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>标题</th>
+                <th style="width:130px;">所属社团</th>
+                <th style="width:90px;">发布人</th>
+                <th style="width:90px;">栏目</th>
+                <th style="width:140px;">提交时间</th>
+                <th style="width:90px;">状态</th>
+                <th style="width:130px;">操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+                    <tr>
+                        <td class="t-title">
+                            <a href='#' data-demo="静态演示版不执行服务端操作，请在本机完整版中演示" target="_blank">程序设计协会春季算法训练营报名开启</a>
+                        </td>
+                        <td>程序设计协会</td>
+                        <td>陈子航</td>
+                        <td>招新信息</td>
+                        <td>2026-12-14 08:16</td>
+                        <td><span class='st st-wait'>待审核</span></td>
+                        <td>
+                            <a class="link-edit" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">通过</a>
+                            <a onclick="return confirm(&#39;确定拒绝这篇资讯吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">拒绝</a>
+                            
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <td class="t-title">
+                            <a href='#' data-demo="静态演示版不执行服务端操作，请在本机完整版中演示" target="_blank">摄影协会「光影校园」作品征集开始</a>
+                        </td>
+                        <td>摄影协会</td>
+                        <td>王一鸣</td>
+                        <td>社团动态</td>
+                        <td>2026-12-14 07:51</td>
+                        <td><span class='st st-wait'>待审核</span></td>
+                        <td>
+                            <a class="link-edit" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">通过</a>
+                            <a onclick="return confirm(&#39;确定拒绝这篇资讯吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">拒绝</a>
+                            
+                        </td>
+                    </tr>
+                
+        </tbody>
+    </table>
+
+</div>
+
+
+
+<div class="msg" style="margin-top:24px;">
+    审核规则：社长新发布的资讯默认为「待审核」，只有管理员在这里点“通过”之后才会出现在前台。
+    已通过的资讯如果再被社长编辑，内容会直接更新，不重新进入审核队列。
+</div>
+
+
+        </div>
+    </div>
+</div>
+
+</form>
+<script src="demo.js"></script>
+</body>
+</html>

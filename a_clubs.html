@@ -1,0 +1,899 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+	社团管理 · 社团之家后台
+</title><link rel="icon" type="image/svg+xml" href="Images/favicon.svg" /><link href="App_Themes/Campus/Campus.css" type="text/css" rel="stylesheet" /></head>
+<body class="admin-body">
+<form id="form1" data-form="/admin/ClubManage.aspx">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="BEEDEDC2" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="rOJ6qZ1Xco8Ra5dXRrXMoR8zlfja78xqi1LDr0dGQ1uaUBywZfbIOSv3CW1nuzLvvs6k/1sE1O+7+y8SBMR/rXrJHGt+cg8ATqxcoDV6hB7lnNMGziS+Z9UcEEhyV2YaAgIK4j5gDkVa4TTP9lEjQqSQbQDRd6FdNuZ3eV0D1/j7xndmWVRJv/LYCXjblrIaDBl7g86V4uFfrfpzwADXjCp5utySbri3RP1fy2nkAYRQUvPSrxsLYXvloIgnkQ8IDqF23fAtF5q9KW2g4JYZnz6zj5/RMFFApOyHcF10d81oYX1Su/1cQPD0wpkrPYI3uF4SaHBLi000Cg7dEIph47OrAPr0p6jK3VvBMYo8sX8n7tj14Uz/7RnQLn9FhfzViTA3tcJSgk2zJQ14Tq/vM3fSfp6D3GxFmHVm99EYeBaRF1278WN8PP3c5akCJS6cssd0FopRz7ShZoXIotwsosUQyNLKu7RtM55VfzrFv6Tj094dZo0mhb7PJWp+Hgl5NRnccpNovzJOsY0OQV5mE69A49YYihll0xGc07dGib9yuTzDXZdERdG8FOnpSkmrPtqVmweLkbuP6PgvPDWgD0JpHDPLL0URndL5lk8vQcg5txXYcy50GXl7PQovgppla5gU7ApCWIuTgM+myQnjmz2m6kJKHF+SVQNBGpIzTNi8hnkBQnEIcMQjHaia8jDxjeJnpPeSd+RS4jwjiMqK81/vz0xCUSFCkCkrYIAOQR7Vp1v6MYXJ4H652GTcE2KZVoT7ifpuSbrEGm24DR4mWWE57dwQHFdSUtK0/BDqH0FfpdZBpP0XJuCJysx5qYKJFIZkSXxGR5exmy0uqfmVYnZCaLn92/ia4tT7cn3bXnBiieuX+wf9njl3Vdmt/FxeII4JsTWAKCJRkCmRd5DV3HXAGXT1vGSE8zzmyydtpAcZeKTK2+PJ48nc/yuvoJnBf0G2ynYbpPYhY4qbJB7+mA4nuiiPdeUlimaApwZrstMdOyHccsY+a83PMcTKNBbbLca9qTNM3bL4ufOkYSASj1Cu/HuyjQ9IxqDUwF38200XAF1T1p36DyK+h885JoshtIFfGf3PP7MWePJe27CRP3mq9wSJuNJvT5K92gsH1OfOXDmF/BITn+djhOmFGcSn81/geIM9hQA0IXCBZdeLzk/0YBj1DlqMOIL9YN86kkFB2O9J3z6hH/yTrKww6uATDLkeIx/HXTYpSAkpUTSwu3TeZoVQ8qwhHhjkG5xPlEayQhJQ4/fNoueiONg5ytF55yQ/3YOfOzYR/Iz0nShNesPPjSve+oUuFYY/+knXrUUWxsgumn2zAsRbNqkKM7+o7ZoZbHsbWBopLhQ9ru9n5lxG+IhSwWX10p5yCj4XwmQme8AEw5xZG7g4jb9MjU6rSW7tbqhhR5n5bShm/QeqcCOlj3TwagBoIQ8cKvk3XCxTFjxHHgyE6vsHlSp5BhwqfH2KvrlI4jOgm9l9GeEDrwvgIF9i7De9W6uJiypudghqc7PbeAB3sZXdrzTvC/eBomUO90w+wse/CxT9J/ybNjp1mBdR0UrdccVkVXHvgbPMP7N56Kl+waRg+AzcjsXWKeqhnl9WctUCT1WZ6MLMo/rxBpNA2UcQ69V3F0TnqTFNJJABvdk4i0FeHLlAnlncJLO803bM58yA6kA9c2HoxxRxSL2iYzKcFnOKxHfqHsyLvi0jXXv23aSwxQV6Zc6JFGGlvaOn5BUNCl/OSLpXcssvxcrMW9jPRobymgprGoI=" />
+
+<div class="admin-shell">
+    <aside class="admin-side">
+        <div class="logo">
+            <b>社团之家</b>
+            <span>后台管理</span>
+        </div>
+        <nav class="admin-nav">
+            <a href="a_default.html" class=''>工作台</a>
+            <a href="a_audit.html" class=''>帖子审核</a>
+            <a href="a_articles.html" class=''>我的发布</a>
+            <a href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示" class=''>发布新资讯</a>
+            <a href="a_clubs.html" class='on'>社团管理</a>
+            <a href="index.html">返回前台</a>
+        </nav>
+    </aside>
+
+    <div class="admin-main">
+        <div class="admin-top">
+            <div class="who">当前登录：<b>金可欣（jinkexin &#183; 超级管理员）</b></div>
+            <div class="who">
+                <a onclick="return confirm(&#39;确定要退出登录吗？&#39;);" id="btnLogout" href="login.html" data-logout="1">退出登录</a>
+            </div>
+        </div>
+
+        <div class="admin-content">
+            
+
+<h2 style="font-size:16px;margin-bottom:16px;">社团管理</h2>
+
+
+
+<div class="panel" style="margin-bottom:22px;">
+    <h3 style="font-size:14.5px;margin-bottom:16px;">新增社团</h3>
+    <div style="display:grid;grid-template-columns:1.2fr 1fr 0.8fr 0.8fr;gap:16px;">
+        <div class="form-row" style="margin:0;">
+            <label>社团名称</label>
+            <input name="ctl00$MainContent$txtClubName" type="text" id="MainContent_txtClubName" class="input" placeholder="例如：羽毛球协会" />
+        </div>
+        <div class="form-row" style="margin:0;">
+            <label>社团类型</label>
+            <select name="ctl00$MainContent$ddlClubType" id="MainContent_ddlClubType" class="select">
+	<option value="学术科技">学术科技</option>
+	<option value="文化艺术">文化艺术</option>
+	<option value="体育运动">体育运动</option>
+	<option value="公益实践">公益实践</option>
+	<option value="创新创业">创新创业</option>
+	<option value="兴趣交流">兴趣交流</option>
+
+</select>
+        </div>
+        <div class="form-row" style="margin:0;">
+            <label>成立年份</label>
+            <input name="ctl00$MainContent$txtYear" type="text" id="MainContent_txtYear" class="input" placeholder="2015" />
+        </div>
+        <div class="form-row" style="margin:0;">
+            <label>成员人数</label>
+            <input name="ctl00$MainContent$txtMembers" type="text" id="MainContent_txtMembers" class="input" placeholder="0" />
+        </div>
+    </div>
+    <div class="form-row" style="margin:16px 0 0;">
+        <label>社团简介</label>
+        <input name="ctl00$MainContent$txtIntro" type="text" id="MainContent_txtIntro" class="input" placeholder="一句话介绍这个社团" />
+    </div>
+    <div class="form-actions" style="margin-top:16px;">
+        <input type="submit" name="ctl00$MainContent$btnAdd" value="添加社团" id="MainContent_btnAdd" class="btn-solid" />
+    </div>
+</div>
+
+<table class="data-table">
+    <thead>
+        <tr>
+            <th>社团名称</th>
+            <th style="width:100px;">类型</th>
+            <th style="width:110px;">社长</th>
+            <th style="width:110px;">登录账号</th>
+            <th style="width:80px;">成员</th>
+            <th style="width:90px;">已发资讯</th>
+            <th style="width:70px;">操作</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+                <tr>
+                    <td><a href="ClubDetail_1.html" target="_blank">程序设计协会</a></td>
+                    <td>学术科技</td>
+                    <td>陈子航</td>
+                    <td>club01</td>
+                    <td>186</td>
+                    <td>3</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_2.html" target="_blank">数学建模协会</a></td>
+                    <td>学术科技</td>
+                    <td>林晓彤</td>
+                    <td>club02</td>
+                    <td>142</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_3.html" target="_blank">金融投资协会</a></td>
+                    <td>学术科技</td>
+                    <td>赵梓萱</td>
+                    <td>club03</td>
+                    <td>268</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_4.html" target="_blank">经济学社</a></td>
+                    <td>学术科技</td>
+                    <td>周睿</td>
+                    <td>club04</td>
+                    <td>154</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_5.html" target="_blank">会计学社</a></td>
+                    <td>学术科技</td>
+                    <td>孙嘉懿</td>
+                    <td>club05</td>
+                    <td>132</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_6.html" target="_blank">法学研究会</a></td>
+                    <td>学术科技</td>
+                    <td>吴桐</td>
+                    <td>club06</td>
+                    <td>108</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_7.html" target="_blank">电子设计协会</a></td>
+                    <td>学术科技</td>
+                    <td>郑一凡</td>
+                    <td>club07</td>
+                    <td>96</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_8.html" target="_blank">机器人创客社</a></td>
+                    <td>学术科技</td>
+                    <td>何思远</td>
+                    <td>club08</td>
+                    <td>88</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_9.html" target="_blank">摄影协会</a></td>
+                    <td>文化艺术</td>
+                    <td>王一鸣</td>
+                    <td>club09</td>
+                    <td>216</td>
+                    <td>4</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_10.html" target="_blank">轮滑社</a></td>
+                    <td>体育运动</td>
+                    <td>李泊宁</td>
+                    <td>club10</td>
+                    <td>176</td>
+                    <td>2</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_11.html" target="_blank">话剧社</a></td>
+                    <td>文化艺术</td>
+                    <td>张若晗</td>
+                    <td>club11</td>
+                    <td>124</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_12.html" target="_blank">街舞社</a></td>
+                    <td>文化艺术</td>
+                    <td>刘欣然</td>
+                    <td>club12</td>
+                    <td>198</td>
+                    <td>2</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_13.html" target="_blank">合唱团</a></td>
+                    <td>文化艺术</td>
+                    <td>徐嘉禾</td>
+                    <td>club13</td>
+                    <td>156</td>
+                    <td>2</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_14.html" target="_blank">管乐团</a></td>
+                    <td>文化艺术</td>
+                    <td>高远</td>
+                    <td>club14</td>
+                    <td>84</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_15.html" target="_blank">民乐团</a></td>
+                    <td>文化艺术</td>
+                    <td>马晓雨</td>
+                    <td>club15</td>
+                    <td>76</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_16.html" target="_blank">舞蹈团</a></td>
+                    <td>文化艺术</td>
+                    <td>曹雨桐</td>
+                    <td>club16</td>
+                    <td>118</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_17.html" target="_blank">羽毛球协会</a></td>
+                    <td>体育运动</td>
+                    <td>谢明轩</td>
+                    <td>club17</td>
+                    <td>232</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_18.html" target="_blank">篮球协会</a></td>
+                    <td>体育运动</td>
+                    <td>韩沐</td>
+                    <td>club18</td>
+                    <td>286</td>
+                    <td>2</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_19.html" target="_blank">足球协会</a></td>
+                    <td>体育运动</td>
+                    <td>罗嘉树</td>
+                    <td>club19</td>
+                    <td>264</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_20.html" target="_blank">乒乓球协会</a></td>
+                    <td>体育运动</td>
+                    <td>唐婉</td>
+                    <td>club20</td>
+                    <td>178</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_21.html" target="_blank">青年志愿者协会</a></td>
+                    <td>公益实践</td>
+                    <td>邓欣怡</td>
+                    <td>club21</td>
+                    <td>426</td>
+                    <td>3</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_22.html" target="_blank">红十字会学生分会</a></td>
+                    <td>公益实践</td>
+                    <td>冯乐</td>
+                    <td>club22</td>
+                    <td>132</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_23.html" target="_blank">环保协会</a></td>
+                    <td>公益实践</td>
+                    <td>蒋雨蒙</td>
+                    <td>club23</td>
+                    <td>108</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_24.html" target="_blank">支教协会</a></td>
+                    <td>公益实践</td>
+                    <td>沈知白</td>
+                    <td>club24</td>
+                    <td>96</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_25.html" target="_blank">社区服务社</a></td>
+                    <td>公益实践</td>
+                    <td>秦朗</td>
+                    <td>club25</td>
+                    <td>88</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_26.html" target="_blank">心理协会</a></td>
+                    <td>公益实践</td>
+                    <td>许清越</td>
+                    <td>club26</td>
+                    <td>124</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_27.html" target="_blank">礼仪队</a></td>
+                    <td>公益实践</td>
+                    <td>施雨薇</td>
+                    <td>club27</td>
+                    <td>62</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_28.html" target="_blank">主持人协会</a></td>
+                    <td>公益实践</td>
+                    <td>楼宇轩</td>
+                    <td>club28</td>
+                    <td>74</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_29.html" target="_blank">创业协会</a></td>
+                    <td>创新创业</td>
+                    <td>侯思齐</td>
+                    <td>club29</td>
+                    <td>168</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_30.html" target="_blank">市场营销协会</a></td>
+                    <td>创新创业</td>
+                    <td>崔子墨</td>
+                    <td>club30</td>
+                    <td>142</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_31.html" target="_blank">电子商务社</a></td>
+                    <td>创新创业</td>
+                    <td>范书瑶</td>
+                    <td>club31</td>
+                    <td>118</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_32.html" target="_blank">模拟联合国</a></td>
+                    <td>创新创业</td>
+                    <td>彭昱</td>
+                    <td>club32</td>
+                    <td>106</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_33.html" target="_blank">商业案例社</a></td>
+                    <td>创新创业</td>
+                    <td>董雨橙</td>
+                    <td>club33</td>
+                    <td>94</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_34.html" target="_blank">产品设计社</a></td>
+                    <td>创新创业</td>
+                    <td>尹嘉言</td>
+                    <td>club34</td>
+                    <td>82</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_35.html" target="_blank">动漫社</a></td>
+                    <td>兴趣交流</td>
+                    <td>苏沐橙</td>
+                    <td>club35</td>
+                    <td>216</td>
+                    <td>2</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_36.html" target="_blank">汉服社</a></td>
+                    <td>兴趣交流</td>
+                    <td>卢星野</td>
+                    <td>club36</td>
+                    <td>138</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_37.html" target="_blank">相声社</a></td>
+                    <td>兴趣交流</td>
+                    <td>白亦辰</td>
+                    <td>club37</td>
+                    <td>96</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_38.html" target="_blank">美食社</a></td>
+                    <td>兴趣交流</td>
+                    <td>夏栀</td>
+                    <td>club38</td>
+                    <td>172</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_39.html" target="_blank">书法协会</a></td>
+                    <td>兴趣交流</td>
+                    <td>顾清和</td>
+                    <td>club39</td>
+                    <td>84</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_40.html" target="_blank">辩论协会</a></td>
+                    <td>兴趣交流</td>
+                    <td>童未眠</td>
+                    <td>club40</td>
+                    <td>128</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_41.html" target="_blank">统计与数据科学协会</a></td>
+                    <td>学术科技</td>
+                    <td>严之遥</td>
+                    <td>club41</td>
+                    <td>96</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_42.html" target="_blank">国际经济与贸易研究会</a></td>
+                    <td>学术科技</td>
+                    <td>缪嘉宁</td>
+                    <td>club42</td>
+                    <td>112</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_43.html" target="_blank">人力资源管理协会</a></td>
+                    <td>学术科技</td>
+                    <td>曾若拙</td>
+                    <td>club43</td>
+                    <td>104</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_44.html" target="_blank">财政税务研究会</a></td>
+                    <td>学术科技</td>
+                    <td>游子恒</td>
+                    <td>club44</td>
+                    <td>88</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_45.html" target="_blank">物流与供应链协会</a></td>
+                    <td>学术科技</td>
+                    <td>诸葛明</td>
+                    <td>club45</td>
+                    <td>92</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_46.html" target="_blank">信息管理与安全协会</a></td>
+                    <td>学术科技</td>
+                    <td>慕容雪</td>
+                    <td>club46</td>
+                    <td>86</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_47.html" target="_blank">网球协会</a></td>
+                    <td>体育运动</td>
+                    <td>闻人澈</td>
+                    <td>club47</td>
+                    <td>124</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_48.html" target="_blank">排球协会</a></td>
+                    <td>体育运动</td>
+                    <td>简一诺</td>
+                    <td>club48</td>
+                    <td>168</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_49.html" target="_blank">游泳协会</a></td>
+                    <td>体育运动</td>
+                    <td>路遥知</td>
+                    <td>club49</td>
+                    <td>132</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_50.html" target="_blank">瑜伽社</a></td>
+                    <td>体育运动</td>
+                    <td>焦雨眠</td>
+                    <td>club50</td>
+                    <td>146</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_51.html" target="_blank">健身健美协会</a></td>
+                    <td>体育运动</td>
+                    <td>瞿思远</td>
+                    <td>club51</td>
+                    <td>178</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_52.html" target="_blank">跆拳道社</a></td>
+                    <td>体育运动</td>
+                    <td>慕容舟</td>
+                    <td>club52</td>
+                    <td>96</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_53.html" target="_blank">助残志愿服务队</a></td>
+                    <td>公益实践</td>
+                    <td>薛听澜</td>
+                    <td>club53</td>
+                    <td>78</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_54.html" target="_blank">图书馆志愿者协会</a></td>
+                    <td>公益实践</td>
+                    <td>万俟清</td>
+                    <td>club54</td>
+                    <td>92</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_55.html" target="_blank">校园导览志愿队</a></td>
+                    <td>公益实践</td>
+                    <td>窦嘉言</td>
+                    <td>club55</td>
+                    <td>64</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_56.html" target="_blank">无偿献血宣传队</a></td>
+                    <td>公益实践</td>
+                    <td>钱屿森</td>
+                    <td>club56</td>
+                    <td>86</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_57.html" target="_blank">乡村支教联盟</a></td>
+                    <td>公益实践</td>
+                    <td>花映雪</td>
+                    <td>club57</td>
+                    <td>118</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_58.html" target="_blank">金融科技协会</a></td>
+                    <td>创新创业</td>
+                    <td>季向晚</td>
+                    <td>club58</td>
+                    <td>134</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_59.html" target="_blank">跨境电商协会</a></td>
+                    <td>创新创业</td>
+                    <td>宗越白</td>
+                    <td>club59</td>
+                    <td>108</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_60.html" target="_blank">商业数据分析社</a></td>
+                    <td>创新创业</td>
+                    <td>池砚舟</td>
+                    <td>club60</td>
+                    <td>96</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_61.html" target="_blank">职业发展协会</a></td>
+                    <td>创新创业</td>
+                    <td>阮清欢</td>
+                    <td>club61</td>
+                    <td>156</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_62.html" target="_blank">吉他社</a></td>
+                    <td>兴趣交流</td>
+                    <td>欧阳澈</td>
+                    <td>club62</td>
+                    <td>164</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_63.html" target="_blank">桌游社</a></td>
+                    <td>兴趣交流</td>
+                    <td>燕归鸿</td>
+                    <td>club63</td>
+                    <td>138</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_64.html" target="_blank">推理社</a></td>
+                    <td>兴趣交流</td>
+                    <td>汤鸣谦</td>
+                    <td>club64</td>
+                    <td>112</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_65.html" target="_blank">茶文化研究会</a></td>
+                    <td>兴趣交流</td>
+                    <td>梅子涵</td>
+                    <td>club65</td>
+                    <td>76</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+                <tr>
+                    <td><a href="ClubDetail_66.html" target="_blank">天文观测社</a></td>
+                    <td>兴趣交流</td>
+                    <td>单知夏</td>
+                    <td>club66</td>
+                    <td>82</td>
+                    <td>1</td>
+                    <td>
+                        <a onclick="return confirm(&#39;确定要删除这个社团吗？&#39;);" class="danger" href="#" data-demo="静态演示版不执行服务端操作，请在本机完整版中演示">删除</a>
+                    </td>
+                </tr>
+            
+    </tbody>
+</table>
+
+
+        </div>
+    </div>
+</div>
+
+</form>
+<script src="demo.js"></script>
+</body>
+</html>

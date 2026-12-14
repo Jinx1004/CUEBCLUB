@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a2340"/><stop offset="1" stop-color="#7b3f6a"/>
+</linearGradient>
+</defs>
+<rect width="800" height="450" fill="url(#sky)"/>
+<circle cx="120" cy="60" r="140" fill="#e0a0a8" opacity="0.08"/>
+<circle cx="720" cy="400" r="180" fill="#e0a0a8" opacity="0.06"/>
+<polygon points="180,0 320,330 40,330" fill="#e0a0a8" opacity="0.30"/><polygon points="420,0 520,330 320,330" fill="#e0a0a8" opacity="0.22"/><polygon points="660,0 760,330 560,330" fill="#e0a0a8" opacity="0.16"/><ellipse cx="400" cy="352" rx="300" ry="62" fill="#e0a0a8" opacity="0.35"/><rect x="0" y="360" width="800" height="90" fill="#3a2340" opacity="0.95"/><rect x="40" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="128" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="216" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="304" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="392" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="480" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="568" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="656" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><rect x="744" y="0" width="14" height="300" fill="#e0a0a8" opacity="0.10"/><circle cx="400" cy="250" r="26" fill="#e0a0a8" opacity="0.8"/><rect x="385" y="272" width="30" height="70" rx="14" fill="#e0a0a8" opacity="0.7"/>
+<rect width="800" height="450" fill="url(#sky)" opacity="0.10"/>
+</svg>

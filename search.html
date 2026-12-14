@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>站内搜索 · 首都经济贸易大学社团之家</title>
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg" />
+<link href="App_Themes/Campus/Campus.css" rel="stylesheet" />
+<style>
+.sr-head{padding:44px 0 6px;}
+.sr-head h1{font-size:26px;color:var(--ink);margin:0 0 8px;}
+.sr-head p{color:#6b7785;font-size:13.5px;margin:0 0 22px;}
+.sr-bar{display:flex;gap:10px;max-width:620px;}
+.sr-bar input{flex:1;height:44px;border:1px solid var(--line);border-radius:10px;padding:0 14px;font-size:14px;outline:none;background:#fff;}
+.sr-bar input:focus{border-color:#9dbbdd;box-shadow:0 0 0 3px rgba(42,107,176,.10);}
+.sr-bar button{height:44px;padding:0 22px;border:none;border-radius:10px;background:var(--brand);color:#fff;font-size:14px;cursor:pointer;}
+.sr-meta{color:#97a1ae;font-size:13px;margin:22px 0 4px;}
+.sr-item{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid #eef1f6;}
+.sr-item h3{font-size:16px;margin:0 0 6px;line-height:1.5;}
+.sr-item h3 a{color:var(--ink);}
+.sr-item p{margin:0;color:#6b7785;font-size:13px;line-height:1.8;max-width:76ch;}
+.sr-sub{color:#97a1ae;font-size:12.5px;margin-top:8px;}
+.sr-empty{padding:60px 0;color:#97a1ae;text-align:center;}
+</style>
+</head>
+<body>
+<header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <img src="Images/logo.svg" alt="校徽" />
+                <span>
+                    <span class="brand-title">社团之家</span>
+                    <span class="brand-sub">CUEB CLUB</span>
+                </span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html" class='on'>首页</a>
+                <a href="ArticleList.html" class=''>全部资讯</a>
+                <a href="ClubList.html" class=''>社团总览</a>
+                <a href="ArticleList_cat2.html" class=''>活动预告</a>
+                <a href="Service.html" class=''>办事指南</a>
+            </nav>
+
+            <div class="header-search">
+                <span class="search-ico" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"
+                        stroke-linecap="round">
+                        <circle cx="6.8" cy="6.8" r="4.9" />
+                        <line x1="10.6" y1="10.6" x2="14.3" y2="14.3" />
+                    </svg>
+                </span>
+                <input name="ctl00$txtSearch" type="text" id="txtSearch" placeholder="搜索资讯、社团…" />
+                <input type="submit" name="ctl00$btnSearch" value="搜索" id="btnSearch" class="btn-go" />
+            </div>
+
+            <div class="header-user">
+                <a class="user-login" href="login.html">登录</a>
+                
+            </div>
+        </div>
+    </header>
+<main class="wrap">
+    <div class="sr-head">
+        <h1>站内搜索</h1>
+        <p>在全部资讯的标题、摘要与所属社团中检索。静态版为前端检索，结果取自已发布资讯。</p>
+        <div class="sr-bar">
+            <input id="srInput" type="search" placeholder="输入关键词，如 摄影、招新、讲座…" />
+            <button id="srBtn" type="button">搜 索</button>
+        </div>
+        <div class="sr-meta" id="srMeta"></div>
+    </div>
+    <div id="srList"></div>
+</main>
+<footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <h4>关于社团之家</h4>
+                    <p>首都经济贸易大学学生社团信息发布与交流平台，汇集全校社团的资讯、活动与招新信息，由学生社团联合会负责运营维护。</p>
+                </div>
+                <div>
+                    <h4>快速导航</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="ArticleList.html">全部资讯</a></li>
+                        <li><a href="ClubList.html">社团总览</a></li>
+                        <li><a href="Service.html">办事指南</a></li>
+                        <li><a href="search.html">站内搜索</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li>学生活动中心 203 室</li>
+                        <li>010-8395 2100</li>
+                        <li>club@cueb.edu.cn</li>
+                        <li><a href="login.html">管理入口</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>学校地址</h4>
+                    <ul>
+                        <li>北京市丰台区花乡</li>
+                        <li>张家路口 121 号</li>
+                        <li>邮编 100070</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 首都经济贸易大学 学生社团联合会</span>
+                <span>《动态网站设计与开发》结课作业 · 学号 32024210016</span>
+            </div>
+        </div>
+    </footer>
+<script src="articles.js"></script>
+<script src="demo.js"></script>
+<script>
+(function () {
+    var q = new URLSearchParams(location.search).get('kw') || '';
+    var box = document.getElementById('srInput');
+    var meta = document.getElementById('srMeta');
+    var list = document.getElementById('srList');
+    box.value = q;
+
+    function run(kw) {
+        kw = (kw || '').trim();
+        var rows = window.CC_ARTICLES || [];
+        var hit = rows.filter(function (a) {
+            if (!kw) return false;
+            return (a.t + ' ' + a.s + ' ' + a.club + ' ' + a.c).toLowerCase().indexOf(kw.toLowerCase()) >= 0;
+        });
+        meta.textContent = kw ? ('“' + kw + '” 共找到 ' + hit.length + ' 条结果') : ('资讯库共 ' + rows.length + ' 条，请输入关键词');
+        if (!kw) { list.innerHTML = ''; return; }
+        if (!hit.length) { list.innerHTML = '<div class="sr-empty">没有匹配的资讯，换个词试试。</div>'; return; }
+        list.innerHTML = hit.map(function (a) {
+            return '<article class="sr-item"><div><h3><a href="ArticleDetail_' + a.id + '.html">' + a.t + '</a></h3>' +
+                '<p>' + a.s + '</p><div class="sr-sub">' + a.club + ' · ' + a.c + ' · ' + a.d + ' · 阅读 ' + a.v + '</div></div></div></article>';
+        }).join('');
+        if (window.scrollTo) window.scrollTo(0, 0);
+    }
+
+    document.getElementById('srBtn').onclick = function () { run(box.value); };
+    box.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); run(box.value); } });
+    if (q) run(q);
+})();
+</script>
+</body>
+</html>

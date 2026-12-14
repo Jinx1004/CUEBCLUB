@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#1f4e8c"/><stop offset="1" stop-color="#3d86c6"/>
+</linearGradient>
+</defs>
+<rect x="4" y="4" width="112" height="112" rx="28" fill="url(#g1)"/>
+<circle cx="96" cy="26" r="30" fill="#ffffff" opacity="0.10"/>
+<circle cx="26" cy="98" r="24" fill="#ffffff" opacity="0.08"/>
+<text x="60" y="74" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB',sans-serif"
+      font-size="40" font-weight="700" fill="#ffffff" letter-spacing="1">程序</text>
+</svg>

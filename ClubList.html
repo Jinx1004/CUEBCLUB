@@ -1,0 +1,934 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+	社团总览 · 社团之家
+</title><link rel="icon" type="image/svg+xml" href="Images/favicon.svg" /><link href="App_Themes/Campus/Campus.css" type="text/css" rel="stylesheet" /></head>
+<body>
+    <form id="form1" data-form="/ClubList.aspx">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="8B2C5610" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="icQnlT0IWWFl0u1UdJyz6RfYhdd3cXVuS5hY3hDyDVd2BBIZcLcloCgOsv5ZKdNmKlgN5svOjgXqLGODIUNbAlOh4iuk77UCTb+BYBiTIFp27jyxssE7xpglz+DvKWAj7Dbvgea+rrGv4Mr6FW1ffQ==" />
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <img src="Images/logo.svg" alt="校徽" />
+                <span>
+                    <span class="brand-title">社团之家</span>
+                    <span class="brand-sub">CUEB CLUB</span>
+                </span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html" class=''>首页</a>
+                <a href="ArticleList.html" class=''>全部资讯</a>
+                <a href="ClubList.html" class='on'>社团总览</a>
+                <a href="ArticleList_cat2.html" class=''>活动预告</a>
+                <a href="Service.html" class=''>办事指南</a>
+            </nav>
+
+            <div class="header-search">
+                <span class="search-ico" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"
+                        stroke-linecap="round">
+                        <circle cx="6.8" cy="6.8" r="4.9" />
+                        <line x1="10.6" y1="10.6" x2="14.3" y2="14.3" />
+                    </svg>
+                </span>
+                <input name="ctl00$txtSearch" type="text" id="txtSearch" placeholder="搜索资讯、社团…" />
+                <input type="submit" name="ctl00$btnSearch" value="搜索" id="btnSearch" class="btn-go" />
+            </div>
+
+            <div class="header-user">
+                <a class="user-login" href="login.html">登录</a>
+                
+            </div>
+        </div>
+    </header>
+
+    
+
+<section class="page-head">
+    <div class="wrap">
+        <h1>社团总览</h1>
+        <p>全校在册学生社团一览，点击卡片查看社团主页与全部资讯</p>
+    </div>
+</section>
+
+<div class="wrap main">
+    <div class="filter-bar">
+        
+                <a class='tab on' href='ClubList.html'>全部<em>66</em></a>
+            
+                <a class='tab' href='ClubList_type学术科技.html'>学术科技<em>14</em></a>
+            
+                <a class='tab' href='ClubList_type文化艺术.html'>文化艺术<em>7</em></a>
+            
+                <a class='tab' href='ClubList_type体育运动.html'>体育运动<em>11</em></a>
+            
+                <a class='tab' href='ClubList_type公益实践.html'>公益实践<em>13</em></a>
+            
+                <a class='tab' href='ClubList_type创新创业.html'>创新创业<em>10</em></a>
+            
+                <a class='tab' href='ClubList_type兴趣交流.html'>兴趣交流<em>11</em></a>
+            
+    </div>
+
+    <div class="section-head">
+        <h2>共 66 个社团</h2>
+        <a class="more" href="ArticleList_cat4.html">正在招新 →</a>
+    </div>
+
+    <div id="MainContent_pnlList">
+	
+        <div class="club-grid">
+            
+                    <a class="club-card" href='ClubDetail_21.html'>
+                        <img class="mark" src='Images/club21.svg' alt='青年志愿者协会' />
+                        <h3>青年志愿者协会</h3>
+                        <div class="type">公益实践</div>
+                        <p>校内规模最大的公益社团，长期开展支教、助老、赛会服务与社区共建。</p>
+                        <div class="foot">
+                            <span>成立于 2003 年</span>
+                            <span>426 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_18.html'>
+                        <img class="mark" src='Images/club18.svg' alt='篮球协会' />
+                        <h3>篮球协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>承办校内篮球联赛，负责裁判培训、赛程编排与赛事运营。</p>
+                        <div class="foot">
+                            <span>成立于 2002 年</span>
+                            <span>286 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_3.html'>
+                        <img class="mark" src='Images/club03.svg' alt='金融投资协会' />
+                        <h3>金融投资协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>研究资本市场与投资策略，定期举办模拟炒股大赛、行业研究与从业者分享会。</p>
+                        <div class="foot">
+                            <span>成立于 2009 年</span>
+                            <span>268 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_19.html'>
+                        <img class="mark" src='Images/club19.svg' alt='足球协会' />
+                        <h3>足球协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>组织十一人制联赛与五人制夜场，男女足均有独立队伍。</p>
+                        <div class="foot">
+                            <span>成立于 2001 年</span>
+                            <span>264 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_17.html'>
+                        <img class="mark" src='Images/club17.svg' alt='羽毛球协会' />
+                        <h3>羽毛球协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>每周固定场地活动，组织院系联赛与新生杯，也负责校队选拔。</p>
+                        <div class="foot">
+                            <span>成立于 2007 年</span>
+                            <span>232 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_9.html'>
+                        <img class="mark" src='Images/club09.svg' alt='摄影协会' />
+                        <h3>摄影协会</h3>
+                        <div class="type">文化艺术</div>
+                        <p>用镜头记录校园与城市，定期组织外拍、暗房冲洗与年度作品展。</p>
+                        <div class="foot">
+                            <span>成立于 2004 年</span>
+                            <span>216 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_35.html'>
+                        <img class="mark" src='Images/club35.svg' alt='动漫社' />
+                        <h3>动漫社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>同人创作、cosplay 与漫展出行，是校内的二次元聚集地。</p>
+                        <div class="foot">
+                            <span>成立于 2006 年</span>
+                            <span>216 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_12.html'>
+                        <img class="mark" src='Images/club12.svg' alt='街舞社' />
+                        <h3>街舞社</h3>
+                        <div class="type">文化艺术</div>
+                        <p>Hiphop、Popping、Breaking 多舞种并行，校运会开幕式常驻表演团队。</p>
+                        <div class="foot">
+                            <span>成立于 2013 年</span>
+                            <span>198 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_1.html'>
+                        <img class="mark" src='Images/club01.svg' alt='程序设计协会' />
+                        <h3>程序设计协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>以代码解决实际问题，常年开设算法训练营、项目实战营，并承办校内程序设计竞赛。</p>
+                        <div class="foot">
+                            <span>成立于 2015 年</span>
+                            <span>186 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_20.html'>
+                        <img class="mark" src='Images/club20.svg' alt='乒乓球协会' />
+                        <h3>乒乓球协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>台内技术与体能训练结合，校内选拔赛与友谊赛常年不断。</p>
+                        <div class="foot">
+                            <span>成立于 2008 年</span>
+                            <span>178 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_51.html'>
+                        <img class="mark" src='Images/club51.svg' alt='健身健美协会' />
+                        <h3>健身健美协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>器械训练与体态管理，举办校园健身挑战赛与体型测试。</p>
+                        <div class="foot">
+                            <span>成立于 2014 年</span>
+                            <span>178 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_10.html'>
+                        <img class="mark" src='Images/club10.svg' alt='轮滑社' />
+                        <h3>轮滑社</h3>
+                        <div class="type">体育运动</div>
+                        <p>刷街、平花与速滑三线并行，是校内最活跃的户外运动社团之一。</p>
+                        <div class="foot">
+                            <span>成立于 2010 年</span>
+                            <span>176 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_38.html'>
+                        <img class="mark" src='Images/club38.svg' alt='美食社' />
+                        <h3>美食社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>食堂测评、烘焙课堂与节气食谱，用食物把大家连接在一起。</p>
+                        <div class="foot">
+                            <span>成立于 2018 年</span>
+                            <span>172 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_29.html'>
+                        <img class="mark" src='Images/club29.svg' alt='创业协会' />
+                        <h3>创业协会</h3>
+                        <div class="type">创新创业</div>
+                        <p>提供创业课程、项目孵化与投资人对接，每年举办校园创业市集。</p>
+                        <div class="foot">
+                            <span>成立于 2015 年</span>
+                            <span>168 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_48.html'>
+                        <img class="mark" src='Images/club48.svg' alt='排球协会' />
+                        <h3>排球协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>气排球与硬排并行，承办秋季联赛与院系友谊赛。</p>
+                        <div class="foot">
+                            <span>成立于 2006 年</span>
+                            <span>168 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_62.html'>
+                        <img class="mark" src='Images/club62.svg' alt='吉他社' />
+                        <h3>吉他社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>木吉他与电声并行，组织琴房开放日与年度不插电音乐会。</p>
+                        <div class="foot">
+                            <span>成立于 2006 年</span>
+                            <span>164 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_61.html'>
+                        <img class="mark" src='Images/club61.svg' alt='职业发展协会' />
+                        <h3>职业发展协会</h3>
+                        <div class="type">创新创业</div>
+                        <p>提供简历门诊、面试模拟与行业导师对接，服务全校同学的求职季。</p>
+                        <div class="foot">
+                            <span>成立于 2012 年</span>
+                            <span>156 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_13.html'>
+                        <img class="mark" src='Images/club13.svg' alt='合唱团' />
+                        <h3>合唱团</h3>
+                        <div class="type">文化艺术</div>
+                        <p>校级合唱团体，承担校庆、迎新与毕业季等大型演出任务。</p>
+                        <div class="foot">
+                            <span>成立于 1998 年</span>
+                            <span>156 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_4.html'>
+                        <img class="mark" src='Images/club04.svg' alt='经济学社' />
+                        <h3>经济学社</h3>
+                        <div class="type">学术科技</div>
+                        <p>关注真实世界的经济问题，组织读书会、论文研讨与宏观经济形势分析。</p>
+                        <div class="foot">
+                            <span>成立于 2006 年</span>
+                            <span>154 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_50.html'>
+                        <img class="mark" src='Images/club50.svg' alt='瑜伽社' />
+                        <h3>瑜伽社</h3>
+                        <div class="type">体育运动</div>
+                        <p>晨间与晚间两场练习，注重呼吸、体式与放松，零基础友好。</p>
+                        <div class="foot">
+                            <span>成立于 2015 年</span>
+                            <span>146 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_2.html'>
+                        <img class="mark" src='Images/club02.svg' alt='数学建模协会' />
+                        <h3>数学建模协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>围绕全国大学生数学建模竞赛开展培训与组队，近三年获省级以上奖项三十余项。</p>
+                        <div class="foot">
+                            <span>成立于 2012 年</span>
+                            <span>142 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_30.html'>
+                        <img class="mark" src='Images/club30.svg' alt='市场营销协会' />
+                        <h3>市场营销协会</h3>
+                        <div class="type">创新创业</div>
+                        <p>以真实品牌案例开展营销策划赛，与企业合作落地实战项目。</p>
+                        <div class="foot">
+                            <span>成立于 2013 年</span>
+                            <span>142 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_36.html'>
+                        <img class="mark" src='Images/club36.svg' alt='汉服社' />
+                        <h3>汉服社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>传统服饰与礼仪研习，组织花朝节、中秋雅集与传统节日活动。</p>
+                        <div class="foot">
+                            <span>成立于 2014 年</span>
+                            <span>138 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_63.html'>
+                        <img class="mark" src='Images/club63.svg' alt='桌游社' />
+                        <h3>桌游社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>德式策略与剧本推理并重，每周固定场次，新人可随时加入。</p>
+                        <div class="foot">
+                            <span>成立于 2014 年</span>
+                            <span>138 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_58.html'>
+                        <img class="mark" src='Images/club58.svg' alt='金融科技协会' />
+                        <h3>金融科技协会</h3>
+                        <div class="type">创新创业</div>
+                        <p>研究支付、风控与量化工具，组织 FinTech 案例赛与产品原型开发。</p>
+                        <div class="foot">
+                            <span>成立于 2019 年</span>
+                            <span>134 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_49.html'>
+                        <img class="mark" src='Images/club49.svg' alt='游泳协会' />
+                        <h3>游泳协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>依托校游泳馆开展培训与测试，组织校际游泳邀请赛。</p>
+                        <div class="foot">
+                            <span>成立于 2012 年</span>
+                            <span>132 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_22.html'>
+                        <img class="mark" src='Images/club22.svg' alt='红十字会学生分会' />
+                        <h3>红十字会学生分会</h3>
+                        <div class="type">公益实践</div>
+                        <p>开展急救技能培训、无偿献血宣传与健康知识普及活动。</p>
+                        <div class="foot">
+                            <span>成立于 2006 年</span>
+                            <span>132 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_5.html'>
+                        <img class="mark" src='Images/club05.svg' alt='会计学社' />
+                        <h3>会计学社</h3>
+                        <div class="type">学术科技</div>
+                        <p>面向会计与审计方向，开展实务讲座、考证互助与财务案例大赛。</p>
+                        <div class="foot">
+                            <span>成立于 2011 年</span>
+                            <span>132 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_40.html'>
+                        <img class="mark" src='Images/club40.svg' alt='辩论协会' />
+                        <h3>辩论协会</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>校辩论队的人才库，承办新生辩论赛与京津冀校际邀请赛。</p>
+                        <div class="foot">
+                            <span>成立于 2003 年</span>
+                            <span>128 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_26.html'>
+                        <img class="mark" src='Images/club26.svg' alt='心理协会' />
+                        <h3>心理协会</h3>
+                        <div class="type">公益实践</div>
+                        <p>普及心理健康知识，举办朋辈辅导、减压工作坊与心理健康月活动。</p>
+                        <div class="foot">
+                            <span>成立于 2010 年</span>
+                            <span>124 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_11.html'>
+                        <img class="mark" src='Images/club11.svg' alt='话剧社' />
+                        <h3>话剧社</h3>
+                        <div class="type">文化艺术</div>
+                        <p>每年推出两部原创话剧，从编剧、排练到舞美全部由社员独立完成。</p>
+                        <div class="foot">
+                            <span>成立于 2003 年</span>
+                            <span>124 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_47.html'>
+                        <img class="mark" src='Images/club47.svg' alt='网球协会' />
+                        <h3>网球协会</h3>
+                        <div class="type">体育运动</div>
+                        <p>校内硬地与室外场常年活动，组织院系联赛与新手体验课。</p>
+                        <div class="foot">
+                            <span>成立于 2009 年</span>
+                            <span>124 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_57.html'>
+                        <img class="mark" src='Images/club57.svg' alt='乡村支教联盟' />
+                        <h3>乡村支教联盟</h3>
+                        <div class="type">公益实践</div>
+                        <p>与京郊及西部地区多所小学结对，开展长期支教与课程开发。</p>
+                        <div class="foot">
+                            <span>成立于 2015 年</span>
+                            <span>118 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_16.html'>
+                        <img class="mark" src='Images/club16.svg' alt='舞蹈团' />
+                        <h3>舞蹈团</h3>
+                        <div class="type">文化艺术</div>
+                        <p>中国舞与现代舞并重，多次代表学校参加市级大学生艺术展演。</p>
+                        <div class="foot">
+                            <span>成立于 2000 年</span>
+                            <span>118 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_31.html'>
+                        <img class="mark" src='Images/club31.svg' alt='电子商务社' />
+                        <h3>电子商务社</h3>
+                        <div class="type">创新创业</div>
+                        <p>研究直播电商与平台运营，运营校园助农直播间与选品小组。</p>
+                        <div class="foot">
+                            <span>成立于 2016 年</span>
+                            <span>118 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_64.html'>
+                        <img class="mark" src='Images/club64.svg' alt='推理社' />
+                        <h3>推理社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>以逻辑推理与剧本创作为核心，承办校园推理大赛与密室设计。</p>
+                        <div class="foot">
+                            <span>成立于 2016 年</span>
+                            <span>112 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_42.html'>
+                        <img class="mark" src='Images/club42.svg' alt='国际经济与贸易研究会' />
+                        <h3>国际经济与贸易研究会</h3>
+                        <div class="type">学术科技</div>
+                        <p>研究国际贸易规则与跨境电商实务，组织外贸模拟实训与行业沙龙。</p>
+                        <div class="foot">
+                            <span>成立于 2008 年</span>
+                            <span>112 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_59.html'>
+                        <img class="mark" src='Images/club59.svg' alt='跨境电商协会' />
+                        <h3>跨境电商协会</h3>
+                        <div class="type">创新创业</div>
+                        <p>从选品、店铺运营到物流结算，运营真实的校园跨境小店铺。</p>
+                        <div class="foot">
+                            <span>成立于 2018 年</span>
+                            <span>108 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_23.html'>
+                        <img class="mark" src='Images/club23.svg' alt='环保协会' />
+                        <h3>环保协会</h3>
+                        <div class="type">公益实践</div>
+                        <p>关注校园与社区环境，组织旧物回收、低碳行动与自然观察。</p>
+                        <div class="foot">
+                            <span>成立于 2009 年</span>
+                            <span>108 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_6.html'>
+                        <img class="mark" src='Images/club06.svg' alt='法学研究会' />
+                        <h3>法学研究会</h3>
+                        <div class="type">学术科技</div>
+                        <p>研习法律实务，开展模拟法庭、案例研讨与校园普法宣传。</p>
+                        <div class="foot">
+                            <span>成立于 2008 年</span>
+                            <span>108 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_32.html'>
+                        <img class="mark" src='Images/club32.svg' alt='模拟联合国' />
+                        <h3>模拟联合国</h3>
+                        <div class="type">创新创业</div>
+                        <p>以国际议题辩论与文件写作训练为主，每年举办校内模联大会。</p>
+                        <div class="foot">
+                            <span>成立于 2012 年</span>
+                            <span>106 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_43.html'>
+                        <img class="mark" src='Images/club43.svg' alt='人力资源管理协会' />
+                        <h3>人力资源管理协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>围绕招聘、培训与薪酬模块开展实务训练，承办模拟招聘大赛。</p>
+                        <div class="foot">
+                            <span>成立于 2011 年</span>
+                            <span>104 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_60.html'>
+                        <img class="mark" src='Images/club60.svg' alt='商业数据分析社' />
+                        <h3>商业数据分析社</h3>
+                        <div class="type">创新创业</div>
+                        <p>用数据回答商业问题，训练指标体系搭建、BI 报表与洞察输出。</p>
+                        <div class="foot">
+                            <span>成立于 2020 年</span>
+                            <span>96 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_52.html'>
+                        <img class="mark" src='Images/club52.svg' alt='跆拳道社' />
+                        <h3>跆拳道社</h3>
+                        <div class="type">体育运动</div>
+                        <p>品势与竞技双线训练，定期开展段位考试与校际交流。</p>
+                        <div class="foot">
+                            <span>成立于 2007 年</span>
+                            <span>96 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_24.html'>
+                        <img class="mark" src='Images/club24.svg' alt='支教协会' />
+                        <h3>支教协会</h3>
+                        <div class="type">公益实践</div>
+                        <p>每年寒暑假组队赴京郊与西部乡村开展短期支教与调研。</p>
+                        <div class="foot">
+                            <span>成立于 2012 年</span>
+                            <span>96 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_37.html'>
+                        <img class="mark" src='Images/club37.svg' alt='相声社' />
+                        <h3>相声社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>以校园生活为素材创作段子，每年举办毕业生专场演出。</p>
+                        <div class="foot">
+                            <span>成立于 2010 年</span>
+                            <span>96 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_41.html'>
+                        <img class="mark" src='Images/club41.svg' alt='统计与数据科学协会' />
+                        <h3>统计与数据科学协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>从统计方法到数据可视化，承接校内问卷调研与数据分析项目。</p>
+                        <div class="foot">
+                            <span>成立于 2017 年</span>
+                            <span>96 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_7.html'>
+                        <img class="mark" src='Images/club07.svg' alt='电子设计协会' />
+                        <h3>电子设计协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>从单片机到智能硬件，动手做小车、做传感器，也做毕业设计原型。</p>
+                        <div class="foot">
+                            <span>成立于 2016 年</span>
+                            <span>96 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_33.html'>
+                        <img class="mark" src='Images/club33.svg' alt='商业案例社' />
+                        <h3>商业案例社</h3>
+                        <div class="type">创新创业</div>
+                        <p>拆解真实商业案例，训练结构化分析与商业表达。</p>
+                        <div class="foot">
+                            <span>成立于 2017 年</span>
+                            <span>94 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_54.html'>
+                        <img class="mark" src='Images/club54.svg' alt='图书馆志愿者协会' />
+                        <h3>图书馆志愿者协会</h3>
+                        <div class="type">公益实践</div>
+                        <p>负责图书整理、借阅引导与阅读推广，每学期招募馆员助手。</p>
+                        <div class="foot">
+                            <span>成立于 2011 年</span>
+                            <span>92 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_45.html'>
+                        <img class="mark" src='Images/club45.svg' alt='物流与供应链协会' />
+                        <h3>物流与供应链协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>研究仓配一体化与供应链优化，组织企业参访与沙盘推演。</p>
+                        <div class="foot">
+                            <span>成立于 2016 年</span>
+                            <span>92 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_44.html'>
+                        <img class="mark" src='Images/club44.svg' alt='财政税务研究会' />
+                        <h3>财政税务研究会</h3>
+                        <div class="type">学术科技</div>
+                        <p>关注财税政策与实务操作，开展税收知识竞赛与政策解读讲座。</p>
+                        <div class="foot">
+                            <span>成立于 2010 年</span>
+                            <span>88 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_25.html'>
+                        <img class="mark" src='Images/club25.svg' alt='社区服务社' />
+                        <h3>社区服务社</h3>
+                        <div class="type">公益实践</div>
+                        <p>与丰台多个社区结对，开展便民服务与青少年课业辅导。</p>
+                        <div class="foot">
+                            <span>成立于 2014 年</span>
+                            <span>88 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_8.html'>
+                        <img class="mark" src='Images/club08.svg' alt='机器人创客社' />
+                        <h3>机器人创客社</h3>
+                        <div class="type">学术科技</div>
+                        <p>面向机器人竞赛与创客项目，涵盖机械结构、电控与视觉识别三个方向。</p>
+                        <div class="foot">
+                            <span>成立于 2018 年</span>
+                            <span>88 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_46.html'>
+                        <img class="mark" src='Images/club46.svg' alt='信息管理与安全协会' />
+                        <h3>信息管理与安全协会</h3>
+                        <div class="type">学术科技</div>
+                        <p>聚焦信息系统运维与网络安全，开展攻防演练与安全知识普及。</p>
+                        <div class="foot">
+                            <span>成立于 2019 年</span>
+                            <span>86 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_56.html'>
+                        <img class="mark" src='Images/club56.svg' alt='无偿献血宣传队' />
+                        <h3>无偿献血宣传队</h3>
+                        <div class="type">公益实践</div>
+                        <p>联合血站开展献血车进校园活动，普及献血与健康知识。</p>
+                        <div class="foot">
+                            <span>成立于 2008 年</span>
+                            <span>86 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_14.html'>
+                        <img class="mark" src='Images/club14.svg' alt='管乐团' />
+                        <h3>管乐团</h3>
+                        <div class="type">文化艺术</div>
+                        <p>铜管与木管声部齐全，为学校重大活动提供礼仪演奏与专场音乐会。</p>
+                        <div class="foot">
+                            <span>成立于 2001 年</span>
+                            <span>84 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_39.html'>
+                        <img class="mark" src='Images/club39.svg' alt='书法协会' />
+                        <h3>书法协会</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>软笔与硬笔并修，春节为全校师生写春联是社团的传统项目。</p>
+                        <div class="foot">
+                            <span>成立于 2005 年</span>
+                            <span>84 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_34.html'>
+                        <img class="mark" src='Images/club34.svg' alt='产品设计社' />
+                        <h3>产品设计社</h3>
+                        <div class="type">创新创业</div>
+                        <p>从用户调研到原型制作，做真正能被同学使用的校园产品。</p>
+                        <div class="foot">
+                            <span>成立于 2019 年</span>
+                            <span>82 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_66.html'>
+                        <img class="mark" src='Images/club66.svg' alt='天文观测社' />
+                        <h3>天文观测社</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>组织校园与郊外观测，从月面、行星到流星雨，望远镜开放使用。</p>
+                        <div class="foot">
+                            <span>成立于 2018 年</span>
+                            <span>82 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_53.html'>
+                        <img class="mark" src='Images/club53.svg' alt='助残志愿服务队' />
+                        <h3>助残志愿服务队</h3>
+                        <div class="type">公益实践</div>
+                        <p>与康复中心长期结对，开展陪伴、辅导与无障碍环境宣传。</p>
+                        <div class="foot">
+                            <span>成立于 2013 年</span>
+                            <span>78 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_65.html'>
+                        <img class="mark" src='Images/club65.svg' alt='茶文化研究会' />
+                        <h3>茶文化研究会</h3>
+                        <div class="type">兴趣交流</div>
+                        <p>研习茶类与冲泡技法，举办茶席体验、节气茶会与茶艺展演。</p>
+                        <div class="foot">
+                            <span>成立于 2009 年</span>
+                            <span>76 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_15.html'>
+                        <img class="mark" src='Images/club15.svg' alt='民乐团' />
+                        <h3>民乐团</h3>
+                        <div class="type">文化艺术</div>
+                        <p>以民乐合奏为主，兼有二胡、琵琶、古筝、笛箫等声部。</p>
+                        <div class="foot">
+                            <span>成立于 2005 年</span>
+                            <span>76 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_28.html'>
+                        <img class="mark" src='Images/club28.svg' alt='主持人协会' />
+                        <h3>主持人协会</h3>
+                        <div class="type">公益实践</div>
+                        <p>培养校园主持人才，承办主持人大赛与语言艺术沙龙。</p>
+                        <div class="foot">
+                            <span>成立于 2011 年</span>
+                            <span>74 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_55.html'>
+                        <img class="mark" src='Images/club55.svg' alt='校园导览志愿队' />
+                        <h3>校园导览志愿队</h3>
+                        <div class="type">公益实践</div>
+                        <p>承担开放日与新生入学的校园讲解，是学校接待工作的重要力量。</p>
+                        <div class="foot">
+                            <span>成立于 2016 年</span>
+                            <span>64 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+                    <a class="club-card" href='ClubDetail_27.html'>
+                        <img class="mark" src='Images/club27.svg' alt='礼仪队' />
+                        <h3>礼仪队</h3>
+                        <div class="type">公益实践</div>
+                        <p>承担学校大型活动的礼宾接待、引导与颁奖服务。</p>
+                        <div class="foot">
+                            <span>成立于 2007 年</span>
+                            <span>62 名成员</span>
+                        </div>
+                        <div class="card-go">查看社团主页与全部资讯 →</div>
+                    </a>
+                
+        </div>
+    
+</div>
+
+    
+</div>
+
+
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <h4>关于社团之家</h4>
+                    <p>首都经济贸易大学学生社团信息发布与交流平台，汇集全校社团的资讯、活动与招新信息，由学生社团联合会负责运营维护。</p>
+                </div>
+                <div>
+                    <h4>快速导航</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="ArticleList.html">全部资讯</a></li>
+                        <li><a href="ClubList.html">社团总览</a></li>
+                        <li><a href="Service.html">办事指南</a></li>
+                        <li><a href="search.html">站内搜索</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li>学生活动中心 203 室</li>
+                        <li>010-8395 2100</li>
+                        <li>club@cueb.edu.cn</li>
+                        <li><a href="login.html">管理入口</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>学校地址</h4>
+                    <ul>
+                        <li>北京市丰台区花乡</li>
+                        <li>张家路口 121 号</li>
+                        <li>邮编 100070</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 首都经济贸易大学 学生社团联合会</span>
+                <span>《动态网站设计与开发》结课作业 · 学号 32024210016</span>
+            </div>
+        </div>
+    </footer>
+
+    </form>
+<script src="demo.js"></script>
+</body>
+</html>
